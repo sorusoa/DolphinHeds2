@@ -1,0 +1,391 @@
+/* 基本設定 */
+:root {
+    --primary-color: #007BFF; /* メインカラー */
+    --secondary-color: #0056b3; /* アクセントカラー */
+    --text-color: #333; /* 基本テキストカラー */
+    --bg-color: #FFFFFF; /* 背景色 */
+    --bg-light-color: #f8f9fa; /* 明るい背景色 */
+    --border-color: #dee2e6;
+    --font-family: 'Helvetica Neue', 'Arial', 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', 'Meiryo', sans-serif;
+}
+
+body {
+    margin: 0;
+    font-family: var(--font-family);
+    color: var(--text-color);
+    background-color: var(--bg-color);
+    line-height: 1.7;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* ヘッダー */
+.header {
+    background-color: var(--bg-color);
+    border-bottom: 1px solid var(--border-color);
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-logo a {
+    text-decoration: none;
+    color: var(--text-color);
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.header-nav ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    align-items: center;
+}
+
+.header-nav li {
+    margin-left: 1.5rem;
+}
+
+.header-nav a {
+    text-decoration: none;
+    color: var(--text-color);
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.header-nav a:hover {
+    color: var(--primary-color);
+}
+
+/* ボタン */
+.btn {
+    display: inline-block;
+    padding: 0.75rem 1.5rem;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    text-align: center;
+    transition: all 0.3s;
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    color: #fff;
+}
+
+.btn-primary:hover {
+    background-color: var(--secondary-color);
+    transform: translateY(-2px);
+}
+
+.header-nav .btn {
+    background-color: var(--primary-color);
+    color: #fff;
+    padding: 0.5rem 1rem;
+}
+.header-nav .btn:hover {
+    background-color: var(--secondary-color);
+}
+
+
+/* メインビジュアル */
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1556740738-b6a63e27c4df?q=80&w=2070&auto=format&fit=crop') center/cover;
+    color: #fff;
+    text-align: center;
+    padding: 6rem 0;
+}
+
+.hero-title {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.hero-subtitle {
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.hero-text {
+    font-size: 1.1rem;
+    margin-bottom: 2rem;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* セクション共通 */
+.section {
+    padding: 4rem 0;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2.2rem;
+    margin-bottom: 1rem;
+}
+
+.section-lead {
+    text-align: center;
+    font-size: 1.1rem;
+    color: #666;
+    max-width: 600px;
+    margin: 0 auto 3rem auto;
+}
+
+.subsection-title {
+    font-size: 1.5rem;
+    text-align: center;
+    margin-bottom: 1.5rem;
+    margin-top: 3rem;
+}
+
+.bg-light {
+    background-color: var(--bg-light-color);
+}
+
+/* About */
+.about-content {
+    display: flex;
+    gap: 2rem;
+    margin-top: 3rem;
+}
+.about-item {
+    flex: 1;
+    background: #fff;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+/* Strengths */
+.strengths-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.strength-card {
+    background-color: #fff;
+    padding: 2rem;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.strength-icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.strength-title {
+    font-size: 1.4rem;
+    margin-bottom: 0.5rem;
+}
+
+/* Services & Price */
+.price-card {
+    max-width: 500px;
+    margin: 2rem auto;
+    background: #fff;
+    border: 2px solid var(--primary-color);
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0, 123, 255, 0.1);
+    text-align: center;
+}
+.price-header {
+    background-color: var(--primary-color);
+    color: #fff;
+    padding: 1.5rem;
+    border-radius: 8px 8px 0 0;
+}
+.price-plan-name {
+    font-size: 1.2rem;
+    font-weight: 500;
+    margin: 0;
+}
+.price-value {
+    font-size: 3rem;
+    font-weight: bold;
+    margin: 0;
+}
+.price-unit {
+    font-size: 1rem;
+    font-weight: normal;
+}
+.price-body {
+    padding: 2rem;
+}
+.price-features {
+    list-style: none;
+    padding: 0;
+    margin-top: 1.5rem;
+    text-align: left;
+    display: inline-block;
+}
+.price-features li {
+    margin-bottom: 0.75rem;
+    display: flex;
+    align-items: center;
+}
+.price-features svg {
+    width: 20px;
+    height: 20px;
+    fill: var(--primary-color);
+    margin-right: 0.5rem;
+}
+.target-customers {
+    text-align: center;
+    margin-top: 3rem;
+}
+.target-tags {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+.target-tags span {
+    background-color: var(--bg-light-color);
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    border: 1px solid var(--border-color);
+}
+
+/* Flow */
+.flow-steps {
+    display: flex;
+    justify-content: space-between;
+    gap: 2rem;
+    margin-top: 3rem;
+    position: relative;
+}
+.flow-steps::before {
+    content: '';
+    position: absolute;
+    top: 30px;
+    left: 5%;
+    right: 5%;
+    height: 2px;
+    background-color: var(--border-color);
+    z-index: -1;
+}
+.flow-step {
+    flex: 1;
+    text-align: center;
+    padding: 0 1rem;
+}
+.flow-step-number {
+    background-color: var(--primary-color);
+    color: #fff;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 1rem auto;
+    font-weight: bold;
+    border: 3px solid var(--bg-light-color);
+}
+.flow-step-title {
+    font-size: 1.4rem;
+    margin-bottom: 0.5rem;
+}
+
+/* Works */
+.works-item {
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+    background-color: var(--bg-light-color);
+    padding: 2rem;
+    border-radius: 8px;
+    margin-top: 3rem;
+}
+.works-thumbnail {
+    flex: 1;
+}
+.works-thumbnail img {
+    width: 100%;
+    border-radius: 8px;
+}
+.works-info {
+    flex: 1;
+}
+
+/* CTA */
+.cta-section {
+    background-color: var(--primary-color);
+    color: #fff;
+    text-align: center;
+}
+.cta-section .section-title {
+    color: #fff;
+}
+.cta-section p {
+    font-size: 1.1rem;
+    margin-bottom: 2rem;
+}
+.cta-section .btn-primary {
+    background-color: #fff;
+    color: var(--primary-color);
+}
+.cta-section .btn-primary:hover {
+    background-color: #f0f0f0;
+}
+
+/* Footer */
+.footer {
+    background-color: #333;
+    color: #f4f4f4;
+    padding: 2rem 0;
+    text-align: center;
+}
+
+.footer-info {
+    margin-bottom: 1rem;
+}
+
+.footer-logo {
+    font-size: 1.5rem;
+    margin: 0 0 1rem 0;
+}
+
+.copyright {
+    font-size: 0.9rem;
+    color: #ccc;
+}
+
+/* アニメーション */
+.scroll-fade {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s, transform 0.8s;
+}
+
+.scroll-fade.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* レスポンシブ対応 */
+@media (max-width: 768px) {
+    .header-nav { display: none; } /* 簡単のため非表示に。実際はハンバーガーメニューにする */
+    .hero-title { font-size: 2rem; }
+    .about-content, .flow-steps, .works-item { flex-direction: column; }
+}
